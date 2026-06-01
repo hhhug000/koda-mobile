@@ -1,6 +1,8 @@
 import Editor from '@monaco-editor/react';
 import MenuBar from './components/MenuBar.jsx';
 import { Layout } from './components/Layout.jsx';
+import monacoTheme from './monaco-theme.json';
+import Terminal from './components/Terminal.jsx';
 
 const editorOptions = {
   automaticLayout: true,
@@ -24,10 +26,14 @@ function App() {
   return 'Hello, World!';
 }`}
             options={editorOptions}
+            beforeMount={(monaco) => {
+              monaco.editor.defineTheme('koda-theme', monacoTheme);
+            }}
+            theme="koda-theme"
             className="app-editor"
           />
         )}
-        bottom={<p className="app-message">Hello, World!</p>}
+        bottom={<Terminal />}
       />
     </div>
   );

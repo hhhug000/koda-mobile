@@ -1,0 +1,41 @@
+{
+    "base": "vs-dark",
+    "inherit": true,
+    "rules": [
+        {"token": "keyword", "foreground": "7dd3fc"},
+        {"token": "keyword.control", "foreground": "f97316"},
+        {"token": "entity.name.function", "foreground": "a78bfa"},
+        {"token": "support.function", "foreground": "a78bfa"},
+        {"token": "variable", "foreground": "e0e7ff"},
+        {"token": "variable.parameter", "foreground": "e0e7ff"},
+        {"token": "entity.name.type", "foreground": "86efac"},
+        {"token": "storage.type", "foreground": "86efac"},
+        {"token": "support.type", "foreground": "86efac"},
+        {"token": "string", "foreground": "fbbf24"},
+        {"token": "string.quoted", "foreground": "fbbf24"},
+        {"token": "string.template", "foreground": "fbbf24"},
+        {"token": "constant.numeric", "foreground": "fb923c"},
+        {"token": "constant.character.numeric", "foreground": "fb923c"},
+        {"token": "constant.language.boolean", "foreground": "f87171"},
+        {"token": "constant.language.null", "foreground": "94a3b8"},
+        {"token": "comment", "foreground": "64748b"},
+        {"token": "comment.line", "foreground": "64748b"},
+        {"token": "comment.block", "foreground": "64748b"},
+        {"token": "keyword.operator", "foreground": "cbd5e1"},
+        {"token": "punctuation", "foreground": "cbd5e1"},
+        {"token": "entity.name.tag", "foreground": "06b6d4"},
+        {"token": "meta.tag", "foreground": "06b6d4"},
+        {"token": "entity.other.attribute-name", "foreground": "a78bfa"},
+        {"token": "support.type.property-name", "foreground": "a78bfa"},
+        {"token": "string.regexp", "foreground": "fca5a5"}
+    ],
+    "colors": {
+        "editor.background": "#162637",
+        "editor.foreground": "#DBDDDE",
+        "editorLineNumber.foreground": "#969DA4",
+        "editor.selectionBackground": "#dbe7ff",
+        "editor.lineHighlightBackground": "#151E2A",
+        "editorCursor.foreground": "#2563eb",
+        "editorWhitespace.foreground": "#384049"
+    }
+}
