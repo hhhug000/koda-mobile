@@ -1,0 +1,143 @@
+:root {
+  /* Base Colors */
+  --bg-primary: #ffffff;
+  --bg-surface: #151E2A;
+  --bg-editor: #162637;
+  --bg-menubar: linear-gradient(#223346, #151E2A);
+  --bg-muted: #edf0f7;
+  --text-primary: #DBDDDE;
+  --text-secondary: #969DA4;
+  --border-default: #384049;
+  --border-strong: #b9c2d6;
+  --accent: #2563eb;
+  --accent-soft: #dbe7ff;
+  --shadow: 0 10px 30px rgba(18, 24, 38, 0.08);
+  --panel-radius: 0px;
+  
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+  --space-xl: 24px;
+  
+  /* Syntax Highlighting - Keywords & Control Flow */
+  --syntax-keyword: #7dd3fc;
+  --syntax-control: #f97316;
+  --syntax-function: #a78bfa;
+  --syntax-variable: #e0e7ff;
+  
+  /* Syntax Highlighting - Data Types & Literals */
+  --syntax-type: #86efac;
+  --syntax-string: #fbbf24;
+  --syntax-number: #fb923c;
+  --syntax-boolean: #f87171;
+  --syntax-null: #94a3b8;
+  
+  /* Syntax Highlighting - Comments & Operators */
+  --syntax-comment: #64748b;
+  --syntax-operator: #cbd5e1;
+  --syntax-punctuation: #cbd5e1;
+  
+  /* Syntax Highlighting - Special Elements */
+  --syntax-tag: #06b6d4;
+  --syntax-attribute: #a78bfa;
+  --syntax-property: #a78bfa;
+  --syntax-regex: #fca5a5;
+  --syntax-template-string: #fbbf24;
+  
+  /* Syntax Highlighting - Emphasis & Error */
+  --syntax-emphasis: #ec4899;
+  --syntax-error: #f87171;
+  --syntax-warning: #f97316;
+  --syntax-success: #86efac;
+  --syntax-info: #06b6d4;
+}
+
+html[data-theme='midnight'] {
+  --bg-primary: #0b1020;
+  --bg-surface: #11182b;
+  --bg-muted: #1a2440;
+  --text-primary: #ecf2ff;
+  --text-secondary: #aab7d6;
+  --border-default: #2b3654;
+  --border-strong: #40507b;
+  --accent: #7dd3fc;
+  --accent-soft: rgba(125, 211, 252, 0.12);
+  --shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+  
+  /* Syntax Highlighting for Midnight Theme */
+  --syntax-keyword: #60a5fa;
+  --syntax-control: #f97316;
+  --syntax-function: #c084fc;
+  --syntax-variable: #d1d5db;
+  
+  --syntax-type: #4ade80;
+  --syntax-string: #facc15;
+  --syntax-number: #fb923c;
+  --syntax-boolean: #ef4444;
+  --syntax-null: #78716c;
+  
+  --syntax-comment: #4b5563;
+  --syntax-operator: #9ca3af;
+  --syntax-punctuation: #9ca3af;
+  
+  --syntax-tag: #22d3ee;
+  --syntax-attribute: #d8b4fe;
+  --syntax-property: #d8b4fe;
+  --syntax-regex: #fca5a5;
+  --syntax-template-string: #fbbf24;
+  
+  --syntax-emphasis: #f472b6;
+  --syntax-error: #f87171;
+  --syntax-warning: #fb923c;
+  --syntax-success: #4ade80;
+  --syntax-info: #22d3ee;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+html, body {
+	 height: 100%;
+	 width: 100%;
+	 margin: 0;
+	 padding: 0;
+ 	 background: var(--bg-primary);
+ 	 color: var(--text-primary);
+	 overflow: hidden;
+}
+
+#root, .app-container {
+	 height: 100%;
+	 width: 100%;
+	 margin: 0;
+	 padding: 0;
+ 	 background: var(--bg-primary);
+ 	 color: var(--text-primary);
+	 display: flex;
+	 flex-direction: column;
+}
+
+.app-shell {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  min-width: 0;
+}
+
+.pane-content {
+	 padding: var(--space-md);
+	 font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+ 	 color: var(--text-primary);
+	 height: 100%;
+	 width: 100%;
+}
+
+.lm_root { 
+	height: 100%; 
+	width: 100%;
+}
