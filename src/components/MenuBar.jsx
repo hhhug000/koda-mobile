@@ -1,10 +1,18 @@
-import '../styles/menubar.scss'
+import '../styles/menubar.scss';
 
-function MenuBar() {
+function MenuBar({ onRun, isRunning }) {
     return (
-        <div className="menubar">
-
-        </div>
+        <header className="menubar">
+            <div className="menubar__brand">Koda</div>
+            <button
+                type="button"
+                className="menubar__run-button"
+                onClick={onRun}
+                disabled={isRunning}
+            >
+                {isRunning ? 'Running...' : 'Run'}
+            </button>
+        </header>
     );
 }
 
